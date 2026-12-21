@@ -50,29 +50,25 @@ CPZ dependencies:
 
 External dependencies:
 
-- `org.processing:core:4.5.5`
+- `org.processing:core:4.5.6`
 - resolved by Maven from configured repositories
 - provides Processing rendering APIs and keeps its own license, separate from
   this project's Apache 2.0 license
 
 ### Maven dependency
 
-For a locally installed `0.9.11` candidate, or after `0.9.11` is published,
-add the controls artifact to your Maven project:
+To use `cpz-mvvm-processing-controls` `0.9.17`, install it locally with `mvn clean install`
+or use Maven Central once this version is published. Add this dependency:
 
 ```xml
 <dependency>
     <groupId>io.github.cdpoloz</groupId>
     <artifactId>cpz-mvvm-processing-controls</artifactId>
-    <version>0.9.11</version>
+    <version>0.9.17</version>
 </dependency>
 ```
 
-Version `0.9.10` remains the current stable release available from Maven
-Central; its published POM resolves Processing Core `4.5.5` and
-`cpz-utils 0.2.3` transitively. This source tree prepares `0.9.11`, which keeps
-Processing Core `4.5.5` and updates `cpz-utils` to `0.2.4`. Do not add the
-transitive dependencies as manually copied JARs.
+Maven resolves Processing Core `4.5.6` and `cpz-utils` `0.2.4` transitively.
 
 ### Local development
 
@@ -431,7 +427,7 @@ y resolves against sketch height on every layout. Coordinates are not clamped,
 and position remains manager-wide rather than per notification.
 
 `ProgressBar` is the non-interactive progress display control introduced before
-the notification work and remains available in `0.9.11`.
+the notification work and remains available in `0.9.17`.
 
 Those facades also share a lightweight public contract, `Control`, for the small transversal surface that is common across the controls without exposing MVVM internals.
 

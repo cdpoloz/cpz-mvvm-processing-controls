@@ -6,6 +6,6 @@ authors:
   - family-names: "Polo Zamora"
     given-names: "Carlos"
     website: "https://github.com/cdpoloz"
-version: "0.9.16"
+version: "0.9.17"
 repository-code: "https://github.com/cdpoloz/cpz-mvvm-processing-controls"
 license: Apache-2.0
